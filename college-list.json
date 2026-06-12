@@ -1,0 +1,115 @@
+[
+    {
+    "college_name" : "G Narayanamma Institute of Technology and Science for Women",
+    "college_slug" : "G-Narayanamma-Institute-of-Technology-and-Science-for-Women",
+    "login_url" : "http://103.220.234.237/erp/api/loginCheck" ,
+    "student_login" : "http://103.220.234.237/erp/student/login", 
+    "admin_login" :  "http://103.220.234.237/erp/admin/login",
+    "parent_login" :  "http://103.220.234.237/erp/parent/login"
+    },
+    {
+    "college_name" : "sultan-ul-uloom college",
+    "college_slug" : "sultan-ul-uloom-college",
+    "login_url" : "https://aakcba-erp.edunxt.co.in/api/loginCheck" ,
+    "student_login" : "https://aakcba-erp.edunxt.co.in/student/login", 
+    "admin_login" :  "https://aakcba-erp.edunxt.co.in/admin/login",
+    "parent_login" :  "https://aakcba-erp.edunxt.co.in/parent/login"
+    },
+    {
+     "college_name" : "Hindu College",
+     "college_slug" : "hindu-college",
+     "login_url" : "https://hcet-erp.edunxt.co.in/api/loginCheck" ,
+     "student_login" : "https://hcet-erp.edunxt.co.in/student/login", 
+     "admin_login" :  "https://hcet-erp.edunxt.co.in/admin/login",
+      "parent_login" :  "https://hcet-erp.edunxt.co.in/parent/login"
+    },
+    {
+     "college_name" : "Vasireddy Venkatadri Institute of Technology",
+     "college_slug" : "vasireddy-venkatadri-institute-of-technology",
+     "login_url" : "https://vvit-erp.edunxt.co.in/api/loginCheck" ,
+     "student_login" : "https://vvit-erp.edunxt.co.in/student/login", 
+     "admin_login" :  "https://vvit-erp.edunxt.co.in/admin/login",
+     "parent_login" :  "https://vvit-erp.edunxt.co.in/parent/login"
+    },
+    {
+     "college_name" : "Mahatma Gandhi Institute of Technology",
+     "college_slug" : "Mahatma Gandhi Institute of Technology",
+     "login_url" : "https://mgit-erp.edunxt.co.in/api/loginCheck" ,
+     "student_login" : "https://mgit-erp.edunxt.co.in/student/login", 
+     "admin_login" :  "https://mgit-erp.edunxt.co.in/admin/login",
+     "parent_login" :  "https://mgit-erp.edunxt.co.in/parent/login"
+    },
+    {
+    "college_name": "NBKR Institute of Science & Technology",
+    "college_slug": "NBKR Institute of Science & Technology",
+    "login_url": "https://nbkrist-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://nbkrist-cas.edunxt.co.in/student/login",
+    "admin_login": "https://nbkrist-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://nbkrist-cas.edunxt.co.in/parent/login"
+  },
+  {
+    "college_name": "SUCP",
+    "college_slug": "SUCP",
+    "login_url": "https://sucp-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://sucp-cas.edunxt.co.in/student/login",
+    "admin_login": "https://sucp-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://sucp-cas.edunxt.co.in/parent/login"
+  },
+  {
+    "college_name": "SUCL",
+    "college_slug": "SUCL",
+    "login_url": "https://sucl-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://sucl-cas.edunxt.co.in/student/login",
+    "admin_login": "https://sucl-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://sucl-cas.edunxt.co.in/parent/login"
+  },
+  {
+    "college_name": "MNR University",
+    "college_slug": "MNR University",
+    "login_url": "https://mnru-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://mnru-cas.edunxt.co.in/student/login",
+    "admin_login": "https://mnru-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://mnru-cas.edunxt.co.in/parent/login"
+  },
+  {
+    "college_name": "Jeppiaar University",
+    "college_slug": "Jeppiaar University",
+    "login_url": "https://ju-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://ju-cas.edunxt.co.in/student/login",
+    "admin_login": "https://ju-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://ju-cas.edunxt.co.in/parent/login"
+  },
+   {
+    "college_name": "Jeppiaar Engineering College",
+    "college_slug": "Jeppiaar Engineering College",
+    "login_url": "https://jec-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://jec-cas.edunxt.co.in/student/login",
+    "admin_login": "https://jec-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://jec-cas.edunxt.co.in/parent/login"
+  },
+  {
+    "college_name": "Muffakham Jah College of Engineering and Technology",
+    "college_slug": "Muffakham Jah College of Engineering and Technology",
+    "login_url": "https://mjcet-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://mjcet-cas.edunxt.co.in/student/login",
+    "admin_login": "https://mjcet-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://mjcet-cas.edunxt.co.in/parent/login"
+  },
+  {
+    "college_name": "Bapatla Engineering College",
+    "college_slug": "Bapatla Engineering College",
+    "login_url": "https://bec-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://bec-cas.edunxt.co.in/student/login",
+    "admin_login": "https://bec-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://bec-cas.edunxt.co.in/parent/login"
+  },
+  {
+    "college_name": "Centurion University of Technology and Management",
+    "college_slug": "Centurion University of Technology and Management",
+    "login_url": "https://cutm-cas.edunxt.co.in/api/loginCheck",
+    "student_login": "https://cutm-cas.edunxt.co.in/student/login",
+    "admin_login": "https://cutm-cas.edunxt.co.in/admin/login",
+    "parent_login": "https://cutm-cas.edunxt.co.in/parent/login"
+  }
+   
+]
